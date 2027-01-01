@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>oc wiki</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chara_style.css">
+    <script src="script.js"></script>
+    <style>
+    </style>
+</head>
+
+<body>
+    <header class="nav">
+        <a class="logo" href="#title">星世环行</a>
+        <nav>
+            <a href="#">首页</a>
+            <a href="#characters">角色</a>
+            <a href="#plots">剧情</a>
+            <a href="#world_settings">世界观设定</a>
+            <a href="">特殊</a><!-- 各种pa -->
+        </nav>
+    </header>
+    <div class="blank_for_nav"></div>
+    <div class="banner">
+        <img src="./image/banner.png" alt="">
+    </div>
+    <main>
+        <hn id="title">星世环行</hn>
+        <hr>
+        <nav>
+            <!-- <ul>
+                <li><a href="">首页</a></li>
+                <li><a href="">角色</a></li>
+                <li><a href="">剧情</a></li>
+                <li><a href="">世界观设定</a></li>
+            </ul> -->
+            <table>
+                <th><a href="#">首页</a></th>
+                <th><a href="#characters">角色</a></th>
+                <th><a href="#plots">剧情</a></th>
+                <th><a href="#world_settings">世界观设定</a></th>
+                <th><a href="#">特殊</a></th><!-- 各种pa -->
+            </table>
+        </nav>
+
+        <blockquote class="quote">Rondiganta Steloja Veturoj</blockquote>
+        <div class="warning">
+            <p>代码是纯手搓，请放心食用，请支持冰激凌</p>
+        </div>
+        <div class="warning">
+            <p>该页面尚未完成，还请谅解</p>
+        </div>
+        <div class="warning">
+            <p>部分内容描述比较口语化</p>
+        </div>
+
+        <div class="info">
+            <div class="info-title">星世环行</div>
+            <img src="./image/世界观logo.png" alt="" class="info-illu" style="display: block;">
+            <!-- <div class="info_pics">
+                <div class="pics">
+                    <img src="./image/世界观logo.png" alt="" class="info-illu" style="display: block;">
+                </div>
+            </div> -->
+            <table class="info-table">
+                <tr>
+                    <th>世界观名称</th>
+                    <td>星世环行</td>
+                </tr>
+                <tr>
+                    <th>译名</th>
+                    <td>
+                        Travels of Rounding Stars<br>
+                        セノメグタビ<br>
+                        Rondiganta Steloja Veturoj
+                    </td>
+                </tr>
+                <tr>
+                    <th>风格类型</th>
+                    <td>多元 魔幻</td>
+                </tr>
+                <tr>
+                    <th>作者</th>
+                    <td>挖坑达人冰激凌</td>
+                </tr>
+                <tr>
+                    <th>纪念日</th>
+                    <td>2022年1月2日</td>
+                </tr>
+            </table>
+        </div>
+
+        <p>这是一个多元宇宙，有很多风格各异的世界<span class="black">星球</span></p>
+        <p><s>你说的对，但是《星世环行》是由挖坑达人冰激凌自主研发的一款开放世界冒险游戏，游戏发生在一个被称作“宇宙”的幻想世界，在这里，被神选中的人将被授予“神核”，导引核心之力。你将扮演一位名为“穿梭者”的神秘角色，在自由的旅行中邂逅性格各异、能力独特的同伴们，和他们一起击败强敌，解决世界的矛盾——同时，逐步发掘“宇宙”的真相。</s>
+        </p>
+        <section id="world_settings">
+            <h1>世界观设定</h1>
+            <section>
+                <h2>宇宙</h2>
+                <p class="rel">相关链接：<a href="./pages/regions/0_universe.html">宇宙与地区设定</a></p>
+                <h3>世界/星球</h3>
+                <p>
+                    每个星球（世界）结构为天圆地方，从外面看是圆的，但陆地是平的。离开星球（世界）的方法有上天入地或走到世界（陆地）边缘。<br>
+                    每个星球（世界）是地球被炸后产生的碎片。这些碎片对应不同地区的不同时间段，因此该星球（世界）的人类诞生后会根据该地区该时代的观念迅速发展。<br>
+                    <br>
+                    每个星球（世界）都有一定的神核能量承载力，当地人使用神核力越大，神核能量越大。当神核能量过多，星球（世界）可能会崩塌。<br>
+                    第一次崩塌后，星球（世界）会重建，进入二周目，整个世界焕然一新的样子，可能会保留老建筑（但看上去还是新的）。<br>
+                    世界崩塌的时候会发生这些事：①天崩地裂，②人口流失。<br>
+                    世界重建后可能会：①地块偏移；②人口流动<br>
+                    <br>
+                    每个世界（星球）只同时存在一个守护神，神主要见证当地历史发展，一般不会露面或干预人类活动，无法离开该星球（世界）。神死后会诞生新的继任者。
+                </p>
+
+                <h3>虚空</h3>
+                <p>指宇宙中不属于星球的空间区域，类似于四次元的太空。<br>
+                    以前，人们以为离开自己所在的世界（星球）就会永远消失，因此称“世界外面的区域”为虚空。</p>
+                <h3>空间站</h3>
+                <p>由虚空神创造出的特殊空间，不受星球引力影响，一般存在时间比较短</p>
+            </section>
+            <section>
+                <h2><a href="">神核</a></h2>
+                <p>全称<b>神力核心（core of observer's power）</b>，简称<b>（core/op-core）</b>神核。</p>
+                <p>是一种魔法道具，可以使出神明般的力量。</p>
+                <p>据说，神核的意义是“推动故事发展”，能为故事增添光彩，亦能招来灾祸。</p>
+            </section>
+            <section>
+                <h2><a href="">守护神</a></h2>
+                <p>守护神（observer），别称“真神”，是守护一颗星球的神，既可以直接管理世界的秩序，又有观测世界运行状况的职责</p>
+            </section>
+            <section>
+                <h2>穿梭者</h2>
+                <p>穿梭于世界<span class="black">星球</span>之间者，都可称为穿梭者</p>
+            </section>
+            <section>
+                <h2>种族</h2>
+                <p class="rel">更多详见：<a href="">种族大全</a></p>
+                <h3>人类</h3>
+                <p>就是你们想的正常人类</p>
+                <h3>非人类高等物种</h3>
+                <p>非人类高等物种指不是纯人类但拥有人类智慧的生物。</p>
+                <p>这类生物寿命取决于祖先，一般比人类短。<br>
+                    这类生物在全部高等物种中占少数，有时被人类歧视。<br>
+                    有些非人类高等物种可以在动物形态和人形态之间转换。</p>
+
+                <h3>机械生物</h3>
+                <p>指非正常出生的生物，不一定是机器人，不包括神明</p>
+                <p>包含克隆人、代码人、召唤物等</p>
+            </section>
+            <section>
+                <h2>组织</h2>
+                <p class="rel">更多详见：<a href="">组织大全</a></p>
+                <section>
+                    <h3><a href="">EW组织</a></h3>
+                    <p>电磁波组织（Electric Waves）</p>
+                    <p>一开始是一个为了方便研究宇宙而成立的科学组织，随着人数逐渐增多，慢慢变成了星际政治组织。
+                    </p>
+                    <p>拥有专门的空间站</p>
+                </section>
+                <section>
+                    <h3><a href="">斯必士研究组织</a></h3>
+                    <p>斯必士组织（Spieces）</p>
+                    <p>
+                        一个生物学组织。<br>
+                        建立这个组织的初衷是为了找到让人类进化的方法并方便人们的生活，但不知道为什么，后来一直在搞反人类的研究。<br>
+                        曾经搞过“兽人实验”“克隆人实验”“人格覆写实验”。
+                    </p>
+                </section>
+                <section>
+                    <h3><a href="">魔会</a></h3>
+                    <p>
+                        由一群神核拥有者创立的学会，<br>
+                        一些资深学者经常被其他人称呼为魔女魔男。<br>
+                        主要研究神核、天文学、神秘学，有些学者甚至会虚空语。
+                    </p>
+                </section>
+            </section>
+        </section>
+        <section id="characters">
+            <h1>角色</h1>
+            <p class="rel">点击角色名字以查看个人页面。部分角色暂无页面</p>
+            <div class="hide_content" id="chara_list">
+                <div class="cards_list characterList">
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/luvy-default.png" alt=""
+                                style="transform: translate(45%,185%) scale(5);">
+                            <!-- <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\oc0001luvy.png" alt="" style="transform: translate(0,60%) scale(3);"> -->
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name" href="./pages/characters/luvy.html">淋</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/rain-default.jpg" alt=""
+                                style="transform: translate(35%,210%) scale(6.7);">
+                            <!-- <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\oc0002rain.png" alt="" style="transform: translate(0,60%) scale(3);"> -->
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name" href="./pages/characters/rain.html">雨</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/strea-default.png" alt=""
+                                style="transform: translate(-7%,175%) scale(4.5);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name" href="./pages/characters/strea.html">汐</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/starfire-default.PNG" alt=""
+                                style="transform: translate(0%,160%) scale(5.2);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">星火</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/liana-default.PNG" alt=""
+                                style="transform: translate(-15%,175%) scale(5.2);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">莉安娜</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-稻米.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">稻米</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-墨.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">墨</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-成秀.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">成秀</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-独枝.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">独枝</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/tisu-default.jpg" alt=""
+                                style="transform: translate(-8%,225%) scale(6.5);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">缇苏</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/IMG_1315.PNG" alt=""
+                                style="transform: translate(0%,10%) scale(1.5);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">正智</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/shinri-default.png" alt=""
+                                style="transform: translate(2%,200%) scale(5);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name" href="./pages/characters/shinri.html">真理</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/xuchen立绘.png" alt=""
+                                style="transform: translate(0%,210%) scale(5.4);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name" href="./pages/characters/xuchen.html">旭晨</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/fuyun-default.jpg" alt=""
+                                style="transform: translate(50%,175%) scale(4.5);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">覆云</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-布兰登.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">布兰登</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/hongyi-default.jpg" alt=""
+                                style="transform: translate(15%,317%) scale(8.5);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">鸿翼</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/moonbrille-default.png" alt=""
+                                style="transform: translate(25%,180%) scale(5.4);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">月辉</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-麦吉.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">麦吉</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-灌竹.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">灌竹</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/shengyan-design.PNG" alt=""
+                                style="transform: translate(0%,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">升妍</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">升实</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-堤潇娜.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">堤潇娜</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-陨星.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">陨星</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/flamme-default.PNG" alt=""
+                                style="transform: translate(0%,155%) scale(6);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name" href="./pages/characters/flamme.html">浮拉穆</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/megunda_design.JPG" alt=""
+                                style="transform: translate(148%,114%) scale(6);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name" href="./pages/characters/megunda.html">梅根妲</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-千空.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">千空</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-千世.png" alt=""
+                                style="transform: translate(0,60%) scale(3);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">千世</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/alessio-default.jpg" alt=""
+                                style="transform: translate(-25%,220%) scale(6.5);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">阿雷西奥</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/charman-dgrp.PNG" alt=""
+                                style="transform: translate(0%,190%) scale(5.4);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">查尔门</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">元琉</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/1734105856580.png" alt=""
+                                style="transform: translate(10%,190%) scale(7);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/源文件 (2).png" alt=""
+                                style="transform: translate(10%,190%) scale(6);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">真希</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">里木</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">元陶</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">娜塔莉</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">伯特</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/muyin-default.PNG" alt=""
+                                style="transform: translate(0%,170%) scale(5.2);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">沐银</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/solia-default.png" alt=""
+                                style="transform: translate(12%,210%) scale(5.4);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name" href="./pages/characters/solia.html">索丽亚</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/IMG_1023.PNG" alt=""
+                                style="transform: translate(10%,170%) scale(7);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/clara-default.png" alt=""
+                                style="transform: translate(-5%,200%) scale(6);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">克拉拉</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/setsuo-default.png" alt=""
+                                style="transform: translate(0%,210%) scale(5.1);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">雪绪</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">炎</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">蒸</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">拓尔密斯</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="./image/charaters/karin-design.PNG" alt=""
+                                style="transform: translate(-42%,120%) scale(7.5);">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">卡琳</a>
+                        </span>
+                    </div>
+                    <div class="l_card">
+                        <span class="l_card_img">
+                            <img src="" alt="">
+                        </span>
+                        <span class="l_card_body">
+                            <a class="name">[未命名]</a>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="hide_mask"></div> -->
+            <button id="chara_list_toggle" class="hide_content_toggle">点击展开全部</button>
+            <script>
+                document.getElementById('chara_list_toggle').addEventListener('click',
+                    function () {
+                        var content = document.getElementById('chara_list')
+
+                        if (content.style.maxHeight) {
+                            content.style.maxHeight = null;
+                            content.style.mask = 'linear-gradient(180deg, #000 70%, transparent)';
+                            this.textContent = '点击展开全部';
+                        }
+                        else {
+                            content.style.maxHeight = content.scrollHeight + 'px';
+                            content.style.mask = 'unset';
+                            this.textContent = '收起';
+                        }
+                    }
+
+                );
+            </script>
+        </section>
+        <section id="plots">
+            <h1>剧情</h1>
+            <div class="spoiler">
+                <p> 以下内容含有<span style="color: red;">剧透成分</span>，可能影响观赏作品兴趣，请酌情阅读</p>
+            </div>
+            <h2>主线</h2>
+            <section>
+                <h3 class="chapter_title">双洪篇（第一季）</h3>
+                <span class="enChapter">Chapter of Dual Floods</span>
+                <p>
+                    <a href="" class="ch_luvy">淋</a><a href="" class="ch_rain">雨</a>原本生活在一个无人星球（初始岛）。<br>
+                    有一天，这个星球开始崩塌了，两姐妹被迫分散，掉到了其他星球去。<br>
+                    然后她们就开主线了，她们在不同的东西星球一边生活一边寻找对方，顺便帮忙解决了星球的矛盾，然后再离开原来的星球前往下一站，以此类推。<br>
+                    在此过程中，两人各自不断成长。<br>
+                    后来两人重逢了，但是发生了冲突，解决后又被分开了，逛了几个星球后终于再重逢了。
+                </p>
+            </section>
+            <section>
+                <h3 class="chapter_title">凝结篇（第二季）</h3>
+                <span class="enChapter">Chapter of Condensation</span>
+                <p>
+                    双子一起去旅行，流程和第一季差不多，但两人适应对方新的性格画了不少时间。<br>
+                    后来遇到了复活后的<a class="ch_strea">汐</a>，和她们解释后加入了她们，于是三个人一起旅行，还回到去过的星球解决一些遗留问题。<br>
+                    后来，虚空神因不满以淋雨为中心的剧情走向，向淋雨宣战，双方展开了激烈的战斗，一开始难以分出胜负，后来淋和雨有点不想打了，又逃不掉，她们就开始慢慢转为劣势。问号开始借用她们和自己的潜在神力，同时把自己的生命转化为力量，击败了那个虚空神，自己同归于尽，后来再也没有复活过。
+                </p>
+            </section>
+            <section>
+                <h3 class="chapter_title">再生篇（第三季）</h3>
+                <span class="enChapter">Chapter of Regeneration</span>
+                <details>
+                    <p>
+                        这一季临时换了新主角，并以天然呆少女<a href="" class="ch_xuchen">旭晨</a>为主视角叙事。<br>
+                        开篇就是一群人被绑架来到一场大逃杀，那俩新主角也在，杀来杀去最后剩六人。<br>
+                        这个六人组就是第三季新主角团了。
+                        这六个人身份不同，家乡不同，除了失去了记忆的<a
+                            class="ch_shinri">真理</a>，其他五人的性格，要么阴暗要么内向，一群i人，都有悲惨经历，要么曾经被背叛，要么失去过重要的东西。<br>
+                        然而，真理拉着他们向前走，把他们团结起来的。<br>
+                        后来他们就像前两季主线一样到处旅行冒险，啊对又是这个经典剧情。<br>
+                        途中五人慢慢敞开心扉，开始分享自己的事情。真理也慢慢找回了自己记忆。<br>
+                        到最后，六人发现——他们所处的宇宙，其实是虚拟宇宙，五人都是在现实世界中已经死了或者从未存在的，只有真理是活人，而这个虚拟世界的掌控者企图在真理身上做实验。好在有外界力量（淋雨等人）及时阻止，把真理带出来了，并且保存了这个虚拟宇宙。<br>
+                        在一年后，那五个代码人（？）通过新技术，来到了现实。 
+                    </p>
+                </details>
+            </section>
+            <section>
+                <h3 class="chapter_title">汇流篇（第四季）</h3>
+                <span class="enChapter">Chapter of Convergence</span>
+                <p>
+                    第四季大概是主线前四季的完结篇，把前面的坑都填上，具体情节没想好，就是那个六人组和淋雨探索这个宇宙的其他地方，发现新大陆，淋雨找到父母，解决其他历史遗留问题，跟某位不知名反派对峙，以及发现了成为虚空神的问号，巴拉巴拉。<br>
+                    暂定内容：<br>
+                    本篇有三<span class="black">四（五）</span>条视角不同的线，最终会慢慢汇聚到一条线。<br>
+                    双洪线：淋雨在帮助五个ai来到现实后，继续旅行，主要是在寻找父母。期间，突然得知了汐可能还活着的消息，但一直没有什么头绪。路上还遇到了很多被自己打败过的人。一路上莫名其妙的顺风顺水，直到遇到了新世线和寻宝线。<br>
+                    新世线：六人组在现实中重逢后，回到他们的老家，发现世事变迁，很多东西不在了，接着去拜访那场大逃杀成员们的老家。有一晚，他们做梦梦到了汐，这场梦跟前世的记忆有关。六个人在冒险的途中，一直莫名其妙被反派团阻挠。<br>
+                    寻宝线：本篇的新主角，本线的主角，<a href="" class="ch_megunda">梅根妲</a>和<a href=""
+                        class="ch_flamme">浮拉穆</a>，逃离了封闭的庄园后，开始了一段旅行。<br>
+                    <span class="black">彼岸线：</span><br>
+                    <span class="black">虚空神线/汐线（隐藏线）：</span><br>
+                </p>
+            </section>
+            <section>
+                <h3 class="chapter_title">旅游篇（第五季）</h3>
+                <p>
+                    五个来自不同星球的人跟团旅游，碰巧遇上星球之间的冲突，五个人开始了惊心动魄的生存冒险。
+                </p>
+            </section>
+            <section>
+                <h2 class="chapter_title">非主线/前传/番外</h2>
+            </section>
+            <section>
+                <h3 class="chapter_title">蒸发篇（第零季）</h3>
+                <p>
+                    这是万恶之源，主线之前的十几年的故事
+                </p>
+            </section>
+            <section>
+                <h3 class="chapter_title">溯源篇（第2.5季）</h3>
+                <span class="enChapter">Chapter of Tracing</span>
+                <p>
+                    淋雨调查自身背景。
+                </p>
+            </section>
+            <section>
+                <h3 class="chapter_title">彼岸篇（第2.5季）</h3>
+                <span class="enChapter">Chapter of the Other Shore</span>
+                <p>
+                    与淋雨汐无关，但是另外两位“主角”的故事。
+                </p>
+            </section>
+            <section>
+                <h3 class="chapter_title">深海篇</h3>
+                <p>在《再生篇》的故事结束后，淋雨注意到虚拟世界里出现了一个早已毁灭的星球，于是在邀请真理一起去看看</p>
+            </section>
+            <section>
+                <h3 class="chapter_title">十星篇</h3>
+                <span class="enChapter">Chapter of the Ten Planets</span>
+                <p>真理、旭晨等人发现了“十源星”的存在，然后参加了“十逆星”的试炼。</p>
+                <p><span class="black">放在游戏里面 可以看作任何一个角色都能玩的肉鸽</span></p>
+            </section>
+            <section>
+                <h3 class="chapter_title">学院篇</h3>
+                <p>虚空神建立了虚空学院，邀请了有潜力的学生们来学习</p>
+            </section>
+            <section>
+                <h3 class="chapter_title">逆流篇</h3>
+            </section>
+        </section>
+        <section class="Others">
+            <h1>其他</h1>
+            <h2>名称由来</h2>
+            <li>
+                旧名称叫<b>穿梭宇宙</b>（英语：<b>Across the Universe</b>，世界语：<b>Trans la Universo</b>），概括了主线的主要内容。<br>
+                由于该名称像科学记录作品，于是改名。
+            </li>
+            <li>
+                <b>星世环行</b>，“星”与“世”是世界观结构特点，同时这两个属于同一事物；“环”有“环游”的意思，同时还暗示着“星世”其实是围绕着主角转的；“行”是动名词，有旅行的意思，概括了主线主要内容。
+            </li>
+            <li>
+                英语名<b><i>Travels of Rounding Stars</i></b>与世界语名<b><i>Rondiganta Steloja Veturoj</i></b>直译过来是“环星之旅”。
+            </li>
+            <li>
+                日语名<b>セノメグタビ</b>，直译是星之环旅或世之环旅，日语里“星”与“世”的音读是同音。
+            </li>
+            <h2>纪念日相关</h2>
+            <li>1月2日，是大主角淋与雨的生日，同时还是新年后的第二天</li>
+            <li><s>每到年底的时候，又要年终总结又要准备纪念日又要期末周，要忙死了</s></li>
+            <h2>其他</h2>
+            <li>
+                作者喜欢给oc搞各种不同的pa，甚至还会搞衍生世界观跟那些ip联动。目前的同人世界观有：弹丸论破、逆转裁判、女神异闻录5。
+            </li>
+            <h2>旧设定</h2>
+            <ul>
+                <li>最早世界观其实是零零散散的多个世界观。后来为了方便，就把这几个世界观合并为一个。<s>然后要补的设定越来越多了</s>
+                </li>
+                <li>
+                    早期受DSMP影响，主角淋雨的经历原本是穿梭到各个mc服务器，每一个世界相当于一个服务器。<br>
+                    后来世界观跟mc切割了，但主角穿梭到不用世界的设定仍然保留着，世界观逐渐发展成“一个世界其实是一个星球”的宇宙。
+                </li>
+            </ul>
+        </section>
+        <section id="auther">
+            <h1>作者链接</h1>
+            <a href="https://xhslink.com/o/4C9S6JOC2rF">小红书</a>
+            <a href="https://space.bilibili.com/617867371">bilibili</a>
+            <a href="https://m.teyan.xyz/ocMe?id=5612243&index=0">特盐</a>
+            <a href="">X</a>
+            <a href="">YouTube</a>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-top">
+            <div class="footer-col footer-logo">
+                <a class="logo" href="#title">星世环行</a>
+                <p class="intro">这是一个多元宇宙，有很多风格各异的世界</p>
+            </div>
+            <div class="footer-col">
+                <h2 class="col-title">快速导航</h2>
+                <ul class="link-list">
+                    <li><a class="link">首页</a></li>
+                    <li><a class="link">角色</a></li>
+                    <li><a class="link">剧情</a></li>
+                    <li><a class="link">世界观设定</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h2 class="col-title">了解更多</h2>
+                <ul class="link-list">
+                    <li>📺观看手书→<a class="link" href="https://space.bilibili.com/617867371">bilibili</a></li>
+                    <li>🖊️日常→<a class="link" href="https://xhslink.com/o/4C9S6JOC2rF">小红书</a></li>
+                    <li>📘更多→<a class="link" href="https://m.teyan.xyz/ocMe?id=5612243&index=0">特盐</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
