@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wiki-汐</title>
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="../../chara_style.css">
+    <style>
+        body {
+            background-image: none;
+        }
+
+        :root {
+            --c1: #B26B22;
+            --c2: #4A3330;
+            --c3: #E3AD64;
+        }
+
+        /* .tabs button{
+            color: white;
+        } */
+
+        /* th{
+            background-color: var(--c1);
+        } */
+    </style>
+</head>
+
+<body>
+    <header class="nav">
+        <a class="logo" href="../../index.html">星世环行</a>
+        <nav>
+            <a href="../../index.html">首页</a>
+            <a href="../../index.html#characters">角色</a>
+            <a href="../../index.html#plots">剧情</a>
+            <a href="../../index.html#world_settings">世界观设定</a>
+            <a href="">特殊</a><!-- 各种pa -->
+        </nav>
+    </header>
+    <main>
+        <hn id="title">汐</hn>
+        <hr>
+        <!--这一行导航就不需要了吧。。。-->
+        <div class="info">
+            <!-- <table>
+                <tr>方块人立绘</tr>
+                <tr>正比立绘</tr>
+                <tr>这是摆设</tr>
+            </table> -->
+            <!-- <div class="tabs">
+                <button class="tab" onclick="showPic(event,'pic1')">方块人</button>
+                <button class="tab" onclick="showPic(event,'pic2')">正比</button>
+            </div>
+            <span class="info_pics">
+                <img src="E:\Administrator\Pictures\存\c\oc头像\方块人立绘\世界观设卡-问号.png" alt="" id="pic1"
+                    class="info-illu tabcontent">
+                <img src="E:\Administrator\Pictures\存\约的\1756815371566.png" alt="" id="pic2"
+                    class="info-illu tabcontent">
+                <script>
+                function showPic(evt, content) {
+                    var i, tabcontent, tab;
+                    tabcontent = document.getElementsByClassName("tabcontent");
+                    for (i = 0; i < tabcontent.length; i++) {
+                        tabcontent[i].style.display = "none";
+                    }
+                    tab = document.getElementsByClassName("tab");
+                    for (i = 0; i < tab.length; i++) {
+                        tab[i].className = tab[i].className.replace(" active", "");
+                    }
+                    document.getElementById(content).style.display = "block";
+                    evt.currentTarget.className += " active";
+                }
+                showPic(event, 'pic2')
+            </script>
+            </span> -->
+            <div class="info-pics">
+                <input type="radio" name="pic-tab" id="tab1">
+                <input type="radio" name="pic-tab" id="tab2" checked>
+                <div class="tabs">
+                    <label for="tab1">方块人</label>
+                    <label for="tab2">正比</label>
+                </div>
+                <div class="pics">
+                    <img src="../../image/charaters/世界观设卡-问号.png" alt="" 
+                    class="info-illu pic1">
+                    <img src="../../image/charaters/strea-default.png" alt="" 
+                    class="info-illu pic2">
+                </div>
+            </div>
+
+
+            <table class="info-table">
+                <tr class="ta_title">
+                    <th colspan="2">基本资料</th>
+                </tr>
+                <tr>
+                    <th>通用名</th>
+                    <td>汐</td>
+                </tr>
+                <tr>
+                    <th>译名</th>
+                    <td>
+                        Strea<br>
+                        シオ<br>
+                        Stiro
+                    </td>
+                </tr>
+                <tr>
+                    <th>别名</th>
+                    <td>
+                        <i>第1世：</i>叶初/Chu Ye/<ruby>葉<rt>
+                                よう</rt>初<rt>しょ</rt></ruby>/Je Ĉu<br>
+                        <i>第10世：</i>空见子/Kumiko/くみこ//Kumiko<br>
+                        <i>第17世：</i>金桔/Jen/イジェン/Ĝen<br>
+                        <i>第18世：</i>卡蜜拉/Camella/カメッラ/Kamela
+                    </td>
+                </tr>
+                <tr>
+                    <th>外号</th>
+                    <td>牢汐、神秘橙发女人、问号、随变冰淇淋、<s>致敬传奇重生王</s>、苦米可</td>
+                </tr>
+                <tr>
+                    <th>发色</th>
+                    <td>橙发白挑染</td>
+                </tr>
+                <tr>
+                    <th>眼睛色</th>
+                    <td>黄眼</td>
+                </tr>
+                <tr>
+                    <th>身高</th>
+                    <td>165cm</td>
+                </tr>
+                <tr>
+                    <th>年龄</th>
+                    <td>
+                        生理年龄：18<br>
+                        存活年数：可能跟淋雨一样吧
+                    </td>
+                </tr>
+                <tr>
+                    <th>生日</th>
+                    <td>2月4日</td>
+                </tr>
+                <tr>
+                    <th>星座</th>
+                    <td>水瓶座</td>
+                </tr>
+                <tr>
+                    <th>身份</th>
+                    <td>旅行者、重生者<span class="black">、汇流篇虚空神</span></td>
+                </tr>
+                <tr>
+                    <th>性格概括</th>
+                    <td>重生这么多次，已经有多个“自我”了吧<br>
+                        最重要的，是执着、经常有责任感
+                    </td>
+                </tr>
+                <tr>
+                    <th>喜好</th>
+                    <td>聊天、冒险</td>
+                </tr>
+                <tr>
+                    <th>厌恶</th>
+                    <td>斗争</td>
+                </tr>
+                <tr>
+                    <th>印象物</th>
+                    <td>彼岸花、时钟、潮汐</td>
+                </tr>
+                <tr>
+                    <th>萌点</th>
+                    <td>橙发、麻花辫、挑染、黑化、轮回系</td>
+                </tr>
+                <tr>
+                    <th>使用语言</th>
+                    <td>中文、英语<span class="black">、宇宙语</span><br>
+                        其实可能不止这些
+                    </td>
+                </tr>
+                <tr>
+                    <th>出生地</th>
+                    <td><span class="black"><a href="">墨州</a></span></td>
+                </tr>
+                <tr>
+                    <th>出场时间</th>
+                    <td>
+                        双洪篇：R线-多里希篇、R线-？？篇、L线-九盘篇
+                        凝结篇
+                        <span class="black">汇流篇</span>
+                    </td>
+                </tr>
+                <tr>
+                    <th>主要活动范围</th>
+                    <td>全宇宙</td>
+                </tr>
+                <tr>
+                    <th>所属团体</th>
+                    <td>无</td>
+                </tr>
+                <tr>
+                    <th>状态</th>
+                    <td>死了很多次<span class="black">第22世篡位变成虚空神，最后故事结束的时候死了</span></td>
+                </tr>
+                <tr class="ta_title">
+                    <th colspan="2">游戏相关</th>
+                </tr>
+                <tr>
+                    <th>神核属性</th>
+                    <td>冥</td>
+                </tr>
+                <tr>
+                    <th>常用武器</th>
+                    <td>法杖</td>
+                <tr class="ta_title">
+                    <th colspan="2">相关人物</th>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <p>被克隆原主：<a href="" class="ch_luvy">淋</a></p>
+                        <p>亲戚？：<a href="" class="ch_rain">雨</a></p>
+                        <p class="black">母亲：<a href="">麦吉</a></p>
+                        <p class="black">父亲：<a href="">灌竹</a></p>
+                        <p class="black">舅舅：<a href="">墨</a></p>
+                        <p>好友：<a href="" class="ch_starfire">星火</a>、<a href="" class="ch_dolcie">独枝</a></p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- <blockquote class="quote">Rondiganta Steloja Veturoj</blockquote> -->
+        <div class="warning">
+            <p>该页面存在瑕疵，还请谅解</p>
+        </div>
+        <p>首次登场于《双洪篇-R线-多里希篇》，是《凝结篇》的主角之一</p>
+        <p>拥有重生的能力，但每次死后会重生到其他星球，并失去之前的记忆。</p>
+        <p><s>致敬传奇重生王。</s></p>
+        <section class="ChBackgroundStory">
+            <h1>角色经历</h1>
+            <h2>主线前</h2>
+            <h3>第1世(墨州篇)</h3>
+            <p>
+                3岁的<a>淋</a>经历了一次克隆实验后，这位被克隆出来的女孩诞生。后来淋雨的父母赶到现场时，只看到了克隆人，于是他们将克隆人带回家，取名为“叶初”。<br>
+                叶初普普通通地长大。<br>
+                9岁时，叶初死于校门口砍人事件，案发现场没有留下遗体。
+            </p>
+            <h3>第4世(路德篇)</h3>
+            <p>
+                遇到了<a>雪绪</a>。
+            </p>
+            <h3>第6世(？？篇)</h3>
+            <p>
+                遇到了<a>月辉</a>。
+            </p>
+            <h3>第8世(？？篇)</h3>
+            <p>
+                遇到了一个火炬手。
+            </p>
+            <h3>第10世(萍海篇)</h3>
+            <p>
+                她突然出现在萍海，当地居民<a>正智</a>以为她是从天而降的，看了一眼天空然后为她取名“空见子”（苦米可）。<br>
+                萍海正面临着天灾，而苦米可挺身抵御天灾，保护了萍海星，但她牺牲了。<br>
+                <span class="black">此事深深地影响了正智和他的表弟<a class="ch_shinri">真理</a>。</span>
+            </p>
+            <h3>第11世(？？篇)</h3>
+            <p>
+                一个占卜师预言她会有22次人生，并且帮她定位到初始岛去找重要的人，但她在路上意外死了。
+            </p>
+            <h3>第13世(？？篇)</h3>
+            <p>
+                遇到了<a>阿雷西奥</a>，帮他逃离原生家庭失败，后来以协助叛逃为由被处刑。
+            </p>
+            <h3>第16世(迷来篇)</h3>
+            <p>
+                她的大脑被植入远程操控芯片，被强制要求去杀一个人，结果误杀了那个人的朋友<a>覆云</a>。后续又杀害了很多人。<br>
+                稍微清醒了一会之后，回去把其中一个雇佣者<a href="">沐银</a>杀死了。<br>
+                由于杀害人数过多，后来被反智械专治的人爆头了。
+            </p>
+            <h3>第17世(云流篇)</h3>
+            <p>
+                <a>缇苏</a>为她取名叫“金桔”。<br>
+                和“勇者”<a>成秀</a>一起去屠龙，完成后却被成秀背刺杀害了。
+            </p>
+            <h3>第18世(多里希篇)</h3>
+            <p>
+                来到多里希的时候，刚好是守护神暴走大开杀戮的时候。<br>
+                她遇到了<a>星火</a>，星火<span class="black">用自己的本名</span>给她取名叫“卡蜜拉”<br>
+                她在星火的指引下拿到了一堆神核，并成功打败了暴走的守护神。<br>
+                但由于过度使用神核，导致自己也暴走，尤其是触碰了记忆神核，使她想起了无数不好的记忆，使她产生了“报复”的想法，就这样伤害了很多人。<br>
+                在恢复冷静后被抓到监狱，然后星火又把她赎出来并带她逃到偏远的小镇。就这样待了四年。
+            </p>
+
+            <h2>双洪篇（第一季）</h2>
+            <h3>第18世(多里希篇-续)</h3>
+            <p>
+                遇到了<a>雨</a>，由于再次接触神核，再次引发暴走，最终被雨打败。<br>
+                由于她长时间接触了记忆神核，让她记忆恢复了，之后每一次重生都不会失去记忆。
+            </p>
+            <h3>第19世（？？篇）</h3>
+            <p>待补充，总之是再次遇到了雨</p>
+            <h3>第20世（九盘篇）</h3>
+            <p>待补充，总之是遇到了<a>淋</a></p>
+
+            <h2>凝结篇（第二季）</h2>
+            <h3>第21世</h3>
+            <p>待补充，总之是遇到了淋</p>
+            <p>
+                遇到了淋雨两个人，淋雨为她取名叫“汐”。汐就跟着淋雨一起冒险了。<br>
+                一路上解决了很多历史遗留问题。<br>
+                后来，虚空神开始厌恶淋雨，并且向她们发起了战斗（史称“虚空神之战”）。两人在这场战斗打得精疲力尽，最后汐替她们击败了虚空神。<br>
+                汐与虚空神同归于尽。但这一世，她留下了遗体。
+            </p>
+            <h4>云流篇</h4>
+            <p>待补充</p>
+            <h4>多里希篇</h4>
+            <p>待补充</p>
+
+            <h2>汇流篇（第四季）</h2>
+            <div class="spoiler">
+                <p> 以下内容含有<span style="color: red;">严重剧透</span>，请谨慎阅读</p>
+            </div>
+            <details>
+                <h3>第22世</h3>
+                <p>
+                    这一世，她变成了虚空神。之前留下遗体也是这个原因。<br>
+                    在见证淋雨等人击败了大恶魔双子炎蒸后，和主角们见上最后一面后，彻底消失。故事就这样落幕了。
+                </p>
+            </details>
+
+
+        </section>
+        <section class="Others">
+            <h1>余谈</h1>
+            <h2>名字由来</h2>
+            <li>
+                英文名：<br>
+                这个名字是先取的英文名<b>Strea</b><br>
+                由mystery（谜）和steam（蒸汽）组合，去掉了memory（记忆），拼成Strea。<br>
+                去掉memory不仅是因为她曾经丢失过很多次记忆，又含有“不顾过往，追寻未来”的含义。<br>
+                这个名字既能联想到steam（蒸汽）又能想到stream（溪流），这两个词和水循环有关。
+            </li>
+            <li>世界语名：同理，mistero（谜）去掉memoro（记忆）又加上i（英语ea读音），组合成<b>Stiro</b></li>
+            <li>中文名：中文“<b>汐</b>”与英语名发音相似，同时又和“溪”“夕”“昔”“希”等字同音</li>
+            <li>日语名：“<b>汐</b>”音读片假名。</li>
+            <li>
+                其他：
+                <ul>
+                    <li>
+                        “叶初”：作为宇宙第一个克隆人而得名“初”，同时也包含父母害怕丢失她的心情。父母曾经对她谎称是他们第一个孩子才取的名字。
+
+                    </li>
+                    <li>
+                        “空见子”：正智看了一眼天然后拍脑袋想出来的名字。
+                    </li>
+                    <li>
+                        “金桔”：<a>缇苏</a>根据她橙色的头发取的名。
+
+                    </li>
+                    <li>
+                        “卡蜜拉”：星火的本名，为了摆脱家庭而给别人取的。
+                    </li>
+                </ul>
+            </li>
+
+
+            <h2>生日相关</h2>
+            <li>2月4日，是汐的设定想出来的日子。无特别含义。</li>
+            <li>由于早期设定过于复杂，被分裂成了汐和星火两个设定，因此两人同一天生日</li>
+            <h2>其他</h2>
+            <li>
+                汐并不是天生就有挑染的。在刚出生的时候是跟淋一样的橙色头发，和她一样经常扎麻花辫。<br>
+                在某一世中，把一个发绳当作工具用了然后丢了。<br>
+                在云流讨伐恶龙的过程中，由于使用神核次数有点多，头发颜色变深了。<br>
+                在多里希暴走后，长出了白挑染。
+            </li>
+            <li>
+                对应的塔罗牌是<b>审判</b>、<b>愚者</b>。
+            </li>
+
+            <h2>旧设定</h2>
+            <ul>
+                <li>最初的设定是淋雨的结合体，淋雨死后合体转生成了名为“Cream”的人，是橙发双麻花辫，红白色衣服还是个富商女儿、客栈老板，喜欢做甜食。
+                    <ul>
+                        <li>后来随着世界观的完善，“淋雨结合转生”这个设定显得过于复杂，于是分裂成“橙发长得像淋”和“富商女儿”两个不同的设定，也就是汐和<a>星火</a></li>
+                        <ul>
+                            <li>汐继承了橙发黄眼麻花辫以及跟淋有关，只不过为了方便区分，双麻花辫改为单麻花辫，“淋雨转生”简化改为淋的克隆人。</li>
+                            <li>星火继承了另一部分富商女儿、红白色衣服、喜欢做甜食</li>
+                        </ul>
+                    </ul>
+                </li>
+                <li>
+                    旧通用名有“？”（别称“问号”），由于这个人名字太多了不知道该怎么称呼。<br>
+                    对应的英文名是“Unnamed”。
+                    <ul>
+                        <li>
+                            更早的旧名还有“艾希”（Ice）和“奶油”（Cream）
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    旧设定是淋在掉出老家时产生的复制品，旧设定身高和旧设定的淋一样是171cm。同时还是伪神。
+                </li>
+                <li>
+                    性格曾是“一个疯批罢了”
+                </li>
+                <li>
+                    旧设定里，武器是外挂，爱好有“用外挂折磨雨”。
+                </li>
+            </ul>
+        </section>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-col footer-logo">
+                <a class="logo" href="../../index.html">星世环行</a>
+                <p class="intro">这是一个多元宇宙，有很多风格各异的世界</p>
+            </div>
+            <div class="footer-col">
+                <h2 class="col-title">快速导航</h2>
+                <ul class="link-list">
+                    <li><a class="link" href="../../index.html">首页</a></li>
+                    <li><a class="link" href="../../index.html#characters">角色</a></li>
+                    <li><a class="link" href="../../index.html#plots">剧情</a></li>
+                    <li><a class="link" href="../../index.html#world_settings">世界观设定</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h2 class="col-title">了解更多</h2>
+                <ul class="link-list">
+                    <li>📺观看手书→<a class="link" href="https://space.bilibili.com/617867371">bilibili</a></li>
+                    <li>🖊️日常→<a class="link" href="https://xhslink.com/o/4C9S6JOC2rF">小红书</a></li>
+                    <li>📘更多→<a class="link" href="https://m.teyan.xyz/ocMe?id=5612243&index=0">特盐</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
